@@ -1,0 +1,57 @@
+runtime_tools:
+  - import: "app.tooling.example_tools:EchoTool"
+    enabled: true
+
+sandbox_tools:
+  - sandbox: "base"
+    method: "run_shell_command"
+    name: "run_shell_command"
+    description: "Run a shell command in the base sandbox."
+    enabled: true
+  - sandbox: "base"
+    method: "run_ipython_cell"
+    name: "run_ipython_cell"
+    description: "Run Python code in the base sandbox."
+    enabled: true
+
+  - sandbox: "browser"
+    method: "browser_navigate"
+    name: "browser_navigate"
+    description: "Navigate the browser to a URL."
+    enabled: true
+  - sandbox: "browser"
+    method: "browser_snapshot"
+    name: "browser_snapshot"
+    description: "Capture an accessibility snapshot of the current page."
+    enabled: true
+  - sandbox: "browser"
+    method: "browser_click"
+    name: "browser_click"
+    description: "Click a page element."
+    enabled: true
+  - sandbox: "browser"
+    method: "browser_type"
+    name: "browser_type"
+    description: "Type into a page element."
+    enabled: true
+
+  - sandbox: "filesystem"
+    method: "read_file"
+    name: "read_file"
+    description: "Read a file from the sandbox workspace."
+    enabled: true
+  - sandbox: "filesystem"
+    method: "write_file"
+    name: "write_file"
+    description: "Write a file to the sandbox workspace."
+    enabled: true
+  - sandbox: "filesystem"
+    method: "list_directory"
+    name: "list_directory"
+    description: "List a directory in the sandbox workspace."
+    enabled: true
+  - sandbox: "filesystem"
+    method: "search_files"
+    name: "search_files"
+    description: "Search for files in the sandbox workspace."
+    enabled: true

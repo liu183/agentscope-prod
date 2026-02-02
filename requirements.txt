@@ -1,0 +1,7 @@
+agentscope
+agentscope-runtime
+fastapi
+uvicorn
+pyyaml
+openai
+ag-ui-protocol
